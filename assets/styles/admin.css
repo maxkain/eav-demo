@@ -9,3 +9,6 @@
 .form-column>.form-fieldset:last-child {
     flex-grow: 0;
 }
+.form-fieldset-body.collapse:not(.show) {
+    display: none;
+}
